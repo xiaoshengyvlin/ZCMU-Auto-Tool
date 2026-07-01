@@ -4,7 +4,9 @@
 // @version      3.4.0
 // @description  自动预约座位
 // @author       by zako
-// @homepage     https://github.com/xiaoshengyvlin
+// @homepage     https://github.com/xiaoshengyvlin/ZCMU-Auto-Tool
+// @updateURL    https://raw.githubusercontent.com/xiaoshengyvlin/ZCMU-Auto-Tool/main/zcmu-auto-book.user.js
+// @downloadURL  https://raw.githubusercontent.com/xiaoshengyvlin/ZCMU-Auto-Tool/main/zcmu-auto-book.user.js
 // @match        https://libic.zcmu.edu.cn/h5/*
 // @grant        none
 // ==/UserScript==
